@@ -1,4 +1,13 @@
 {
-  "example_qq_account" : "QQ账号",
-  "example_qq_password" : "QQ密码"
+    "qq_account": "",
+    "qq_password": "",
+    "napcat_token": "",
+    "port": "6099",
+    "host": "127.0.0.1",
+    "scheme": "http://",
+    "retry_time": 3,
+    "HTTP_retry_time": 5,
+    "qq_password_md5": "",
+    "napcat_token_sha256": "",
+    "password_md5": ""
 }
